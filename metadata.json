@@ -1,0 +1,6 @@
+{
+  "name": "Smart Warehouse Operations & Order Fulfillment System",
+  "description": "Enterprise-grade intelligent warehouse operations and order fulfillment system with real-time multi-zone inventory allocation, automated wave picking & packing, bottleneck detection, explainable AI decision engine, and high-conversion e-commerce catalog.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
